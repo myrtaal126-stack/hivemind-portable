@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment / secrets
+.env
+*.env
+portable/config/settings.json
+
+# Database / memory
+portable/data/*.db
+portable/data/*.sqlite
+portable/data/*.sqlite3
+portable/memory/*.db
+portable/memory/*.sqlite
+portable/memory/*.sqlite3
+portable/memory/*.sqlite3-*
+
+# Logs
+portable/logs/
+*.log
+
+# Runtime workspace
+portable/workspace/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
